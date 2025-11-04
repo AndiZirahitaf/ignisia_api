@@ -1,8 +1,11 @@
 // server.js
+const cors = require("cors");
+
 const express = require("express");
 const app = express();
 const db = require("./database");
 
+app.use(cors());
 app.use(express.json());
 
 // Import routes
